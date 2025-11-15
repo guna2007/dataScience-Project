@@ -1,0 +1,19 @@
+Official Documentation
+
+Python Docs: https://docs.python.org/3/
+Pandas Docs: https://pandas.pydata.org/docs/
+scikit-learn Docs: https://scikit-learn.org/stable/
+Matplotlib Docs: https://matplotlib.org/stable/
+Seaborn Docs: https://seaborn.pydata.org/
+
+
+Quick Reference Websites
+Stack Overflow: https://stackoverflow.com/ (search specific errors)
+W3Schools Python: https://www.w3schools.com/python/
+GeeksforGeeks: https://www.geeksforgeeks.org/python-programming-language/
+Real Python: https://realpython.com/ (tutorials + cheat sheets)
+Cheat Sheets
+Pandas Cheat Sheet: https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf
+NumPy Cheat Sheet: https://images.datacamp.com/image/upload/v1676302459/Marketing/Blog/Numpy_Cheat_Sheet.pdf
+scikit-learn Algorithm Cheat Sheet: https://scikit-learn.org/stable/tutorial/machine_learning_map/
+Matplotlib Cheat Sheet: https://matplotlib.org/cheatsheets/
